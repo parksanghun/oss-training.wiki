@@ -13,4 +13,4 @@ JAVA
 소스를 구현하고 java -jar foo.jar 로 실행
 
 ## 총라인수, 폴더나뉜구조(depth 2-3), 프로젝트 폴더기준 capture (CLI기반이면 ls 결과)
-
+![](https://github.com/parksanghun/oss-training/blob/master/folder%20tree.png)
