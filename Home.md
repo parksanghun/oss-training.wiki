@@ -7,10 +7,10 @@ Spring Boot
 Spring Framework를 좀 더 편리하게 사용할 수 있는 오픈소스 프레임워크
 
 ## 사용언어
-JAVA
+JAVA, GRADLE
 
 ## 주요 feature에 대한 시나리오 1개 (사용법)
-소스를 구현하고 java -jar foo.jar 로 실행
+소스를 구현하고 gradle build 후 java -jar foo.jar 로 실행
 
 ## 프로젝트 폴더 구조
 ![](https://github.com/parksanghun/oss-training/blob/master/folder%20tree.png)
