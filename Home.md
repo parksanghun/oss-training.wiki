@@ -10,6 +10,7 @@ Spring Framework를 좀 더 편리하게 사용할 수 있는 오픈소스 프�
 JAVA
 
 ## 주요 feature에 대한 시나리오 1개 (사용법)
+소스를 구현하고 java -jar foo.jar 로 실행
 
 ## 총라인수, 폴더나뉜구조(depth 2-3), 프로젝트 폴더기준 capture (CLI기반이면 ls 결과)
 
