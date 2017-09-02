@@ -4,7 +4,7 @@ Welcome to the oss-training wiki!
 Spring Boot
 
 ## 분야 및 한줄 정의
-Spring Boot를 활용하여 기능들을 구현해봅니다. 
+Spring Framework를 좀 더 편리하게 사용할 수 있는 오픈소스 프레임워크
 
 ## 사용언어
 JAVA
