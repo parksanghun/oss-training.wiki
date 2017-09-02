@@ -14,4 +14,3 @@ JAVA
 
 ## 총라인수, 폴더나뉜구조(depth 2-3), 프로젝트 폴더기준 capture (CLI기반이면 ls 결과)
 
-## 본 내용을 팀별 Github wiki에 게시 및 3분 발표진행
